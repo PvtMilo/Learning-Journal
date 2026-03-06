@@ -1,0 +1,83 @@
+* , *::before , *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+h1 , h2, p{
+    margin: 0;
+    padding: 0;
+}
+
+li, ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+img{
+    width: 100%;
+}
+/* testing */
+section{
+    border: 2px solid salmon;
+}
+
+/* LAYOUT */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    margin: 1.2rem 0 ;
+}
+
+.navigations {
+    display: flex;
+    gap: 1em;
+}
+
+#home{
+    background-image: url(./assets/article-image-hero.png);
+    background-size: cover;
+    color: white;
+    padding-top: 4rem;
+    padding-bottom: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+#home h1 {
+    margin: 1rem 0;
+}
+
+#home > * , #contents > * , .navbar{
+    padding: 0 1.5rem;
+}
+
+#contents{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    border: 2px solid yellowgreen;
+}
+
+
+/* TYPOGRAPHY */
+
+nav {
+    font-weight: 600;
+}
+
+#home h1 {
+    line-height: 1;
+}
+
+p {
+    line-height: 1.3;
+}
